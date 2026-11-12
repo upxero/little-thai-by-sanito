@@ -43,11 +43,11 @@ export default function ContactInfo() {
         <FaClock style={{ marginRight: "8px" }} />
         Opening Hours:
       </p>
-
+      
       <ul style={{ paddingLeft: "24px" }}>
-        <li>Tuesday – Saturday, 18:00 – 23:45</li>
-        <li>First Sunday of the month, 18:00 – 23:45</li>
-        <li>Closed: Sunday (except first Sunday of the month) & Monday</li>
+        <li>Lunch: Wednesday – Friday, 12:00 – 15:00</li>
+        <li>Dinner: Tuesday – Saturday, 18:00 – 23:45</li>
+        <li>Closed: Sunday &amp; Monday</li>
       </ul>
     </div>
   );

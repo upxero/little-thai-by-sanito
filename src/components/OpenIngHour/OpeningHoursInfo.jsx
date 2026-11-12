@@ -10,8 +10,8 @@ const Openinginfo = {
   subtext:
     "Experience authentic Thai cuisine in an elegant atmosphere where tradition meets modern artistry.",
   open: "Tuesday – Saturday: 18:00 – 23:45",
-  close: "Every first Sunday of the month: 18:00 – 23:45",
-  note: "Closed: Sunday (except the first Sunday of the month) & Monday",
+  close: "Lunch Wednesday – Friday: 12:00 – 15:00",
+  note: "Closed: Sunday & Monday",
 };
 
 export default function OpeningHoursInfo({ typeTwo }) {
