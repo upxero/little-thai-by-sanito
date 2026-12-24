@@ -18,11 +18,16 @@ import Blog from "./pages/Blog";
 import Blogdetails from "./pages/Blogdetails";
 import ReservationSuccess from "./pages/ReservationSuccess";
 import StickyReserveButton from "./components/StickyReserveButton";
+import TopBarAnnouncement from "./components/TopBarAnnouncement";
 
 export default function App() {
   return (
     <>
+
+      {/* FESTIVE OPENING HOURS */}
+      <TopBarAnnouncement />
       {/* 🔥 ROUTES */}
+      
       <Routes>
         <Route path="/" element={<Main />}>
           <Route index element={<Home />} />
